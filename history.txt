@@ -1,1 +1,2 @@
 Baseline: first ordinary change.
+Baseline: second ordinary change.
